@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LAB3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Lab 3</h1>
+  </header>
+
+  <main>
+    <section class="card" id="task-1">
+      <h2>Завдання 1</h2>
+      <form id="todo-form" class="row">
+        <input type="text" id="todo-input" placeholder="Введіть нову задачу" required>
+        <button type="submit">Додати</button>
+      </form>
+
+      <div class="filters row">
+        <button type="button" class="filter-btn active" data-filter="all">Усі</button>
+        <button type="button" class="filter-btn" data-filter="active">Активні</button>
+        <button type="button" class="filter-btn" data-filter="completed">Виконані</button>
+      </div>
+
+      <ul id="todo-list"></ul>
+    </section>
+
+    <section class="card" id="task-2">
+      <h2>Завдання 2</h2>
+      <div class="row">
+        <button type="button" id="btn-direct">Варіант А: пряма вставка</button>
+        <button type="button" id="btn-fragment">Варіант Б: через DocumentFragment</button>
+        <button type="button" id="btn-clear-table" class="secondary">Очистити таблицю</button>
+      </div>
+      <p id="perf-result" class="result-box">Натисніть кнопку для запуску тесту...</p>
+      
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Ідентифікатор</th>
+              <th>Статус</th>
+            </tr>
+          </thead>
+          <tbody id="perf-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" id="task-3">
+      <h2>Завдання 3</h2>
+      <nav class="tabs">
+        <button type="button" class="tab-btn" data-route="/home">Головна</button>
+        <button type="button" class="tab-btn" data-route="/profile">Профіль</button>
+        <button type="button" class="tab-btn" data-route="/settings">Налаштування</button>
+      </nav>
+      <div id="router-view" class="view-box"></div>
+      <small>Поточний шлях: <code id="current-url"></code></small>
+    </section>
+
+    <section class="card" id="task-4">
+      <h2>Завдання 4</h2>
+      <p>Натисніть на будь-яку картку:</p>
+      <div id="container" class="grid-container"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
